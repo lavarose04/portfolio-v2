@@ -91,7 +91,7 @@ nav .status i{width:8px;height:8px;border-radius:50%;background:var(--accent);bo
 .marquee{position:relative;z-index:1;background:var(--accent);color:#000;padding:22px 0;overflow:hidden;transform:rotate(-2deg) scale(1.05);margin:8vh 0}
 .marquee .track{display:flex;white-space:nowrap;width:max-content;will-change:transform}
 .marquee .track span{font-size:clamp(28px,4vw,56px);font-weight:700;text-transform:uppercase;letter-spacing:-.03em;padding:0 2vw;display:flex;align-items:center;gap:4vw}
-.marquee .track span::after{content:"✦";font-size:.7em}
+.marquee .track span::after{content:"";flex:none;width:.523em;height:.523em;border-radius:50%;background:currentColor;transform:scale(.7)}
 
 /* ---------- Sections ---------- */
 section{position:relative;z-index:1;background:var(--bg)}
